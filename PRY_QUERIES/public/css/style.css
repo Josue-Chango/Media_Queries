@@ -142,7 +142,7 @@ body {
     }
 
     .menu {
-        flex-direction: 2 / span 1;
+        grid-area: 2 / span 1;
     }
 
     .content {
